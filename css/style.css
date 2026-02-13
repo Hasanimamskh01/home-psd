@@ -1,0 +1,97 @@
+/*common css start*/
+/*body{
+	margin: 0;
+	font-family: "Montserrat", sans-serif;
+	font-size: 16px;
+	font-weight: 400;
+	color: #626262;
+}
+.w_100{
+	width: 100%;
+}
+/*common css end*/
+/*header start*/
+header{
+	padding: 60px 0px;
+	/*border: 1px solid red;*/
+}
+.container{
+	margin: 0 auto;
+	width: 90%;
+	/*border: 1px solid red;*/
+	overflow: hidden;
+}
+.logo{
+	width: 10%;
+	/*border: 1px solid red;*/
+	float: left;
+}
+.logo a{}
+.logo a img{}
+
+.menu{
+	margin-top: 3px;
+	width: 75%;
+	/*border: 1px solid red;*/
+	float: right;
+}
+.menu ul{
+	margin: 0;
+	float: right;
+	list-style: none;
+}
+.menu ul li{
+	float: left;
+}
+.menu ul li a{
+	display: inline-block;
+	margin: 0 50px;
+	color: #626262;
+	text-decoration: none;
+	text-transform: uppercase;
+	transition: .33s linear;
+	 font-family: "Work Sans", sans-serif;
+	 font-weight: 900;
+	 font-size: 16px;
+	 font-style: normal;
+}
+.menu ul li:last-child a {
+margin: 0;
+}
+.menu ul li a:hover{
+	color: #ffc178;
+}
+/*header end*/
+/*hero start*/
+.hero{}
+.h_img{}
+/*hero end*/
+/*article start*/
+.article{
+	padding: 100px 0 30px;
+}
+.container2{
+	overflow: hidden;
+	margin: 0 auto;
+	width: 80%;
+	/*border: 1px solid red;*/
+}
+
+}
+.title{
+	font-family: "Work Sans", sans-serif;
+	margin: 20px 0 30px;
+	font-size: 40px;
+    font-weight: 900;
+    text-align: center;
+}
+.text{
+	margin: 0;
+	font-family: "Work Sans", sans-serif;
+	line-height: 24px;
+	 font-size: 16px;
+	 font-style: normal;
+	text-align: center;
+}
+
+/*article end*/
